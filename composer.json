@@ -1,0 +1,20 @@
+{
+    "name": "jairojeffersont/easy-logger",
+    "description": "Biblioteca simples para registrar logs organizados por nível de log.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "JairoJeffersont\\EasyLogger\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Jairo Santos",
+            "email": "jairojeffersont@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    }
+}
